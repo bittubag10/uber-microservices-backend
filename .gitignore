@@ -1,0 +1,23 @@
+# ===================================================
+# 🛑 GLOBAL SETTINGS FOR UBERSYSTEM MICROSERVICES
+# ===================================================
+
+# 1. Saari services ke target folders ko block karo (Heavy build files)
+**/target/
+
+# 2. Saari services ki sensitive config, yml aur properties files ko block karo
+**/*.properties
+**/*.yml
+**/*.yaml
+
+# 3. IntelliJ IDEA ki system files ko ignore karo (Jo abhi screenshot me .idea me dikh rahi hain)
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+**/out/
+**/gen/
+
+# 4. OS temporary files
+.DS_Store
+Thumbs.db
